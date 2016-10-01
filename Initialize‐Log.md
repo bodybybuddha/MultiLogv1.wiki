@@ -1,7 +1,7 @@
 ## Purpose:
 
 ## Usage:
-Initialize-Log -LogName <string> -LogType<"FILE"> 
+Initialize-Log -LogName <string> -LogType<"LOGFILE"> 
 
 Initialize-Log -LogName <string> -LogType<"CIRCULAR"> 
 
