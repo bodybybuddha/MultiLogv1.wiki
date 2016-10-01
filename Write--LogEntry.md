@@ -1,5 +1,3 @@
-# Write-LogEntry
-
 ## Purpose:
 
 
