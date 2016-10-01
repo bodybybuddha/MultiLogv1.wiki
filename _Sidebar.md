@@ -2,4 +2,5 @@
 
 ***
 [Functions](https://github.com/bodybybuddha/MultiLogv1/wiki/Functions)
-Write-Log
+
+[Write-LogEntry](https://github.com/bodybybuddha/MultiLogv1/wiki/Write‐LogEntry)
