@@ -11,4 +11,4 @@
 
 &nbsp;&nbsp;[Stop-Log](https://github.com/bodybybuddha/MultiLogv1/wiki/Stop‐Log)
 
-&nbsp;&nbsp;
+&nbsp;&nbsp;[Send-Log](https://github.com/bodybybuddha/MultiLogv1/wiki/Send‐Log)
