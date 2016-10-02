@@ -8,3 +8,7 @@
 &nbsp;&nbsp;[Start-Log](https://github.com/bodybybuddha/MultiLogv1/wiki/Start‐Log)
 
 &nbsp;&nbsp;[Write-LogEntry](https://github.com/bodybybuddha/MultiLogv1/wiki/Write‐LogEntry)
+
+&nbsp;&nbsp;[Stop-Log](https://github.com/bodybybuddha/MultiLogv1/wiki/Stop‐Log)
+
+&nbsp;&nbsp;
