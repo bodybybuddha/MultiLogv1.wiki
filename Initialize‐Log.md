@@ -3,13 +3,15 @@
 This function will return back a PS Custom Object that will be used with all of the functions in the MultiLogv1 module.  It will also prepare/initialize any needed items for the script work.  For instance, if you opt for event log logging, this function will ensure that an event log exists to write to.
 
 ## Usage:
-    Initialize-Log -ExecutingScriptName <string> -LogType<'LOGFILE'> -LogFileName <string path & filename>
+    Initialize-Log -ExecutingScriptName <string> -LogType<'LOGFILE'> 
+              -LogFileName <string path & filename>
 
-    Initialize-Log -ExecutingScriptName <string> -LogType<"CIRCULAR"> -LogFileName <string path & filename>
+    Initialize-Log -ExecutingScriptName <string> -LogType<"CIRCULAR"> 
+              -LogFileName <string path & filename>
               -ArchiveSize [int64] -ArchiveNumber [int]
 
     Initialize-Log -ExecutingScriptName <string> -LogType<"EVENT">
-              -EventLogName <string> -EventLogRetention [int] -EventLogSize [int64]_
+              -EventLogName <string> -EventLogRetention [int] -EventLogSize [int64]
 
 ## Details:
 
